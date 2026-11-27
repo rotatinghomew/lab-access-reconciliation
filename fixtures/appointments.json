@@ -1,0 +1,42 @@
+[
+  {
+    "directory_id": "DIR7",
+    "appointment": "A",
+    "project": "cupping",
+    "revision": 1,
+    "observed": "2026-12-04T08:00:00Z",
+    "status": "finished"
+  },
+  {
+    "directory_id": "DIR7",
+    "appointment": "B",
+    "project": "coffee-archive",
+    "revision": 1,
+    "observed": "2026-12-04T08:00:00Z",
+    "status": "active"
+  },
+  {
+    "directory_id": "DIR9",
+    "appointment": "C",
+    "project": "soil",
+    "revision": 1,
+    "observed": "2026-12-04T08:00:00Z",
+    "status": "finished"
+  },
+  {
+    "directory_id": "DIR7",
+    "appointment": "A",
+    "project": "cupping",
+    "revision": 2,
+    "observed": "2026-12-04T10:26:00Z",
+    "status": "active"
+  },
+  {
+    "directory_id": "DIR8",
+    "appointment": "D",
+    "project": "cupping",
+    "revision": 1,
+    "observed": "2026-12-04T08:00:00Z",
+    "status": "active"
+  }
+]

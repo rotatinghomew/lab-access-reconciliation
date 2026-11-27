@@ -1,0 +1,26 @@
+[
+  {
+    "person": "P7",
+    "directory_id": "DIR7",
+    "app": "locker",
+    "app_id": "a-7"
+  },
+  {
+    "person": "P7",
+    "directory_id": "DIR7",
+    "app": "calendar",
+    "app_id": "c-7"
+  },
+  {
+    "person": "P8",
+    "directory_id": "DIR8",
+    "app": "calendar",
+    "app_id": "c-8"
+  },
+  {
+    "person": "P9",
+    "directory_id": "DIR9",
+    "app": "locker",
+    "app_id": "a-9"
+  }
+]

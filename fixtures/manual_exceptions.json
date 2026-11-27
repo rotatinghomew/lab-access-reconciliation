@@ -1,0 +1,16 @@
+[
+  {
+    "app": "calendar",
+    "group": "cup-panel",
+    "member": "c-9",
+    "approved_by": "admin-c",
+    "expires": "2026-12-04T19:00:00Z"
+  },
+  {
+    "app": "calendar",
+    "group": "cup-panel",
+    "member": "c-10",
+    "approved_by": "admin-c",
+    "expires": "2026-12-04T17:00:00Z"
+  }
+]

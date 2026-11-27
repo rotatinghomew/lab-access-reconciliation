@@ -1,0 +1,26 @@
+[
+  {
+    "request": "WR-1",
+    "member": "a-9",
+    "change": "remove",
+    "actor": "reviewer-L"
+  },
+  {
+    "request": "WR-2",
+    "member": "c-7",
+    "change": "remove",
+    "actor": "reviewer-C"
+  },
+  {
+    "request": "WR-3",
+    "member": "c-7",
+    "change": "remove",
+    "actor": "reviewer-C"
+  },
+  {
+    "request": "WR-4",
+    "member": "c-7",
+    "change": "remove",
+    "actor": "admin-c"
+  }
+]

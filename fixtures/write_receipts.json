@@ -1,0 +1,42 @@
+[
+  {
+    "app": "locker",
+    "request": "WR-1",
+    "group": "soil-draw",
+    "status": "applied",
+    "revision": 8,
+    "at": "2026-12-04T09:03:00Z"
+  },
+  {
+    "app": "calendar",
+    "request": "WR-2",
+    "group": "cup-panel",
+    "status": "revision-conflict",
+    "revision": 21,
+    "at": "2026-12-04T09:13:00Z"
+  },
+  {
+    "app": "calendar",
+    "request": "WR-3",
+    "group": "cup-panel",
+    "status": "accepted",
+    "revision": 21,
+    "at": "2026-12-04T09:30:00Z"
+  },
+  {
+    "app": "calendar",
+    "request": "WR-3",
+    "group": "cup-panel",
+    "status": "applied",
+    "revision": 22,
+    "at": "2026-12-04T10:32:00Z"
+  },
+  {
+    "app": "calendar",
+    "request": "WR-4",
+    "group": "cup-panel",
+    "status": "manual-remove",
+    "revision": 23,
+    "at": "2026-12-04T10:45:00Z"
+  }
+]
